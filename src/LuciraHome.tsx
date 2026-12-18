@@ -14,8 +14,10 @@ const projects = [
     number: '02',
     name: 'Caeliaris',
     type: 'INTELLIGENT SYSTEMS',
-    description: 'An independent research and development project exploring intelligent systems, computational frameworks, and transparent software architecture.',
+    description: 'An independent research initiative exploring reflective computational architectures, structured reasoning, and transparent systems.',
     accent: 'blue',
+    href: '#caeliaris',
+    internal: true,
   },
   {
     number: '03',
@@ -29,9 +31,9 @@ const projects = [
 ];
 
 export default function LuciraHome() {
-  const [activePage, setActivePage] = useState(window.location.hash === '#xpm' ? 'xpm' : 'home');
+  const [activePage, setActivePage] = useState(window.location.hash === '#xpm' ? 'xpm' : window.location.hash === '#caeliaris' ? 'caeliaris' : 'home');
   useEffect(() => {
-    const syncPage = () => setActivePage(window.location.hash === '#xpm' ? 'xpm' : 'home');
+    const syncPage = () => setActivePage(window.location.hash === '#xpm' ? 'xpm' : window.location.hash === '#caeliaris' ? 'caeliaris' : 'home');
     window.addEventListener('hashchange', syncPage);
     return () => window.removeEventListener('hashchange', syncPage);
   }, []);
@@ -61,6 +63,77 @@ export default function LuciraHome() {
       setStatus('error');
       setMessage('A network error occurred. Please try again.');
     }
+  }
+
+  if (activePage === 'caeliaris') {
+    return (
+      <div className="cael-site">
+        <style>{caelStyles}</style>
+        <header className="cael-header">
+          <a href="#home" className="cael-back">← <span>Lucira Systems</span></a>
+          <div className="cael-header-mark"><span className="cael-mark" /> CAELIARIS</div>
+          <a href="mailto:contact@lucirasystems.com?subject=Caeliaris%20Inquiry" className="cael-contact">Connect with the project ↗</a>
+        </header>
+        <main>
+          <section className="cael-hero">
+            <div className="cael-glow glow-one" /><div className="cael-glow glow-two" />
+            <div className="cael-hero-copy">
+              <div className="cael-kicker"><span /> AN INDEPENDENT COMPUTATIONAL RESEARCH PROJECT</div>
+              <h1>Understanding<br />systems through<br /><em>structured reflection.</em></h1>
+              <p>Caeliaris explores computational architectures for reasoning, memory, and the careful handling of complexity, uncertainty, and contradiction.</p>
+              <a href="#cael-framework" className="cael-primary">Explore the framework <span>↓</span></a>
+            </div>
+            <div className="cael-visual" aria-hidden="true">
+              <div className="cael-visual-ring ring-a" /><div className="cael-visual-ring ring-b" /><div className="cael-visual-ring ring-c" />
+              <div className="cael-visual-core"><span> C </span></div>
+              <i className="cael-node node-one" /><i className="cael-node node-two" /><i className="cael-node node-three" /><i className="cael-node node-four" />
+              <div className="cael-visual-caption">STRUCTURE / REFLECTION / MEMORY</div>
+            </div>
+            <div className="cael-hero-foot"><span>CAELIARIS RESEARCH</span><span>01 — OVERVIEW</span></div>
+          </section>
+
+          <section className="cael-intro" id="cael-framework">
+            <div className="cael-section-head"><div className="cael-kicker"><span /> THE CENTRAL IDEA</div><span>02 / FRAMEWORK</span></div>
+            <div className="cael-intro-grid">
+              <h2>Not every problem<br />has a simple <em>answer.</em></h2>
+              <div><p>Caeliaris is a research direction focused on how computational systems can represent information, examine their own reasoning processes, and preserve unresolved questions without forcing premature conclusions.</p><p>Its design philosophy treats uncertainty as something to describe and investigate, not something to hide. When evidence is incomplete or perspectives conflict, the system should make that state visible.</p></div>
+            </div>
+          </section>
+
+          <section className="cael-principles">
+            <div className="cael-section-head"><div className="cael-kicker"><span /> DESIGN PRINCIPLES</div><span>03 / PRINCIPLES</span></div>
+            <div className="cael-principle-grid">
+              <article><span>01</span><h3>Traceable reasoning</h3><p>Make the structure behind an interpretation inspectable, so conclusions can be questioned and revisited.</p></article>
+              <article><span>02</span><h3>Contradiction-aware</h3><p>Represent competing or unresolved claims explicitly instead of collapsing them into a false consensus.</p></article>
+              <article><span>03</span><h3>Memory with context</h3><p>Organize information with relationships and provenance, preserving how ideas connect and evolve.</p></article>
+              <article><span>04</span><h3>Honest uncertainty</h3><p>Distinguish what is known, inferred, proposed, and still unresolved.</p></article>
+            </div>
+          </section>
+
+          <section className="cael-systems">
+            <div className="cael-section-head"><div className="cael-kicker"><span /> RESEARCH COMPONENTS</div><span>04 / SYSTEMS</span></div>
+            <h2>A family of connected<br /><em>ideas and tools.</em></h2>
+            <div className="cael-systems-grid">
+              <article><div className="cael-system-index">01 / REPRESENTATION</div><h3>ASON</h3><p>Artificial Structure Object Notation — a proposed structured representation for expressing relationships, states, and organized information.</p><small>INTELLIGENCE & MEMORY ARCHITECTURE</small></article>
+              <article><div className="cael-system-index">02 / INTERFACE</div><h3>ULI</h3><p>Unified Logic Interface — a conceptual interface layer intended to coordinate requests, structured inputs, and specialized processing components.</p><small>ORCHESTRATION & EXCHANGE</small></article>
+              <article><div className="cael-system-index">03 / EXPLORATION</div><h3>Project Refract</h3><p>A line of inquiry into recursive exploration, reflection, and examining how ideas change when viewed through different analytical frames.</p><small>RECURSIVE EXPLORATION</small></article>
+              <article><div className="cael-system-index">04 / TOOLING</div><h3>Jason Transpiler</h3><p>A related tooling concept focused on structured translation between representations and computational workflows.</p><small>STRUCTURED TRANSLATION</small></article>
+            </div>
+          </section>
+
+          <section className="cael-method">
+            <div className="cael-method-art" aria-hidden="true"><div className="cael-method-loop loop-one" /><div className="cael-method-loop loop-two" /><div className="cael-method-center">↻</div></div>
+            <div className="cael-method-copy"><div className="cael-kicker"><span /> HOW THE IDEAS CONNECT</div><h2>Represent.<br />Examine.<br /><em>Reconsider.</em></h2><p>The broader research vision is to connect structured representation, interface and orchestration concepts, and recursive analysis into a system that can make its reasoning paths easier to inspect. These components describe a developing architecture, not a claim that every capability is already implemented or independently validated.</p></div>
+          </section>
+
+          <section className="cael-status">
+            <div><div className="cael-kicker"><span /> RESEARCH STATUS</div><h2>An evolving<br /><em>body of work.</em></h2></div>
+            <div className="cael-status-copy"><p>Caeliaris brings together a set of research concepts and software directions that continue to be refined. The names and descriptions on this page outline the intended roles of those components; implementation depth and validation may differ across individual efforts.</p><a href="mailto:contact@lucirasystems.com?subject=Caeliaris%20Research%20Discussion" className="cael-secondary">Discuss Caeliaris ↗</a></div>
+          </section>
+        </main>
+        <footer className="cael-footer"><a href="#home">← Return to Lucira Systems</a><span>CAELIARIS · INDEPENDENT RESEARCH</span><span>© {new Date().getFullYear()} LUCIRA SYSTEMS</span></footer>
+      </div>
+    );
   }
 
   if (activePage === 'xpm') {
@@ -183,7 +256,7 @@ export default function LuciraHome() {
                   {project.demo && <span className="ls-demo-badge">LIVE DEMO · PROTOTYPE</span>}
                   <h3>{project.name}</h3>
                   <p>{project.description}</p>
-                  {project.internal ? <a className="ls-project-link" href={project.href}>Explore XPM <span>↗</span></a> : project.href ? <a className="ls-project-link" href={project.href} target="_blank" rel="noopener noreferrer">{project.demo ? 'Explore live demo' : 'Visit project'} <span>↗</span></a> : <span className="ls-project-note">Independent project</span>}
+                  {project.internal ? <a className="ls-project-link" href={project.href}>{project.name === 'XPM' ? 'Explore XPM' : 'Explore Caeliaris'} <span>↗</span></a> : project.href ? <a className="ls-project-link" href={project.href} target="_blank" rel="noopener noreferrer">{project.demo ? 'Explore live demo' : 'Visit project'} <span>↗</span></a> : <span className="ls-project-note">Independent project</span>}
                 </div>
               </article>
             ))}
@@ -307,4 +380,23 @@ const xpmStyles = `
 @keyframes xpm-spin{to{transform:rotate(360deg)}}@keyframes xpm-float{to{transform:translate3d(-22px,18px,0) scale(1.12)}}
 @media(max-width:760px){.xpm-header{padding:0 18px}.xpm-header-label{display:none}.xpm-hero{grid-template-columns:1fr;padding-top:78px;padding-bottom:75px}.xpm-hero h1{font-size:54px}.xpm-hero-orbit{width:min(72vw,330px);margin:48px auto 12px}.xpm-hero-foot{left:22px;right:22px;font-size:7px}.xpm-hero-foot span:last-child{display:none}.xpm-film-section,.xpm-focus{padding:75px 20px}.xpm-film-frame{padding:4px}.xpm-film-caption{font-size:7px;gap:10px}.xpm-focus-grid{grid-template-columns:1fr}.xpm-focus-grid article{min-height:0}.xpm-frontier{grid-template-columns:1fr;padding:75px 24px;gap:35px}.xpm-frontier-art{width:min(68vw,270px)}.xpm-footer{flex-direction:column;align-items:flex-start;padding:24px}.xpm-footer span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){.xpm-ambient,.xpm-frontier-ring{animation:none}}
+
+const caelStyles = `
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+.cael-site{--c-ink:#eaf6ff;--c-muted:#91a9b8;--c-cyan:#63dff0;--c-blue:#5395ee;--c-violet:#9a8be8;background:#070f1b;color:var(--c-ink);font-family:'DM Sans',sans-serif;min-height:100vh;overflow:hidden}.cael-site *{box-sizing:border-box}.cael-site a{color:inherit;text-decoration:none}
+.cael-header{height:76px;padding:0 clamp(22px,6vw,96px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(126,191,229,.13);background:rgba(7,15,27,.9);backdrop-filter:blur(18px);position:relative;z-index:5}.cael-back,.cael-contact{font-size:12px;color:#c1d5e2}.cael-back{display:flex;gap:12px}.cael-header-mark{font:800 12px Manrope,sans-serif;letter-spacing:.27em;display:flex;align-items:center;gap:12px}.cael-mark{width:12px;height:12px;border:1px solid #66d9ed;transform:rotate(45deg);box-shadow:0 0 16px rgba(92,211,237,.45)}.cael-contact{border:1px solid rgba(99,210,235,.3);padding:11px 15px;color:#9be5f3}
+.cael-hero{min-height:650px;padding:100px clamp(24px,10vw,160px) 60px;position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 78% 43%,rgba(39,111,174,.19),transparent 34%),radial-gradient(ellipse at 45% 100%,rgba(92,71,161,.13),transparent 40%),linear-gradient(120deg,#070f1b,#0a1b2a 58%,#0a1424)}
+.cael-hero:before{content:'';position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:linear-gradient(rgba(119,181,218,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(119,181,218,.08) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(90deg,transparent,#000)}
+.cael-glow{position:absolute;border-radius:50%;filter:blur(75px);pointer-events:none;animation:cael-breathe 11s ease-in-out infinite alternate}.glow-one{width:250px;height:250px;background:rgba(54,173,218,.12);right:12%;top:10%}.glow-two{width:190px;height:190px;background:rgba(129,99,223,.12);right:34%;bottom:0;animation-delay:-5s}
+.cael-hero-copy{position:relative;z-index:1;max-width:620px}.cael-kicker{display:flex;align-items:center;gap:11px;font-size:9px;font-weight:700;letter-spacing:.19em;color:#8cb9cc}.cael-kicker>span{width:6px;height:6px;border-radius:50%;background:var(--c-cyan);box-shadow:0 0 13px var(--c-cyan)}.cael-hero h1,.cael-intro h2,.cael-systems h2,.cael-method h2,.cael-status h2{font:600 clamp(42px,5.2vw,69px)/1.1 Manrope,sans-serif;letter-spacing:-.055em;margin:29px 0 22px}.cael-hero h1 em,.cael-intro h2 em,.cael-systems h2 em,.cael-method h2 em,.cael-status h2 em{font-style:normal;background:linear-gradient(95deg,#66e0ed,#75aaff 58%,#b29aff);-webkit-background-clip:text;background-clip:text;color:transparent}.cael-hero-copy>p{font-size:14px;line-height:1.9;color:#a0b6c5;max-width:470px}.cael-primary{display:inline-flex;gap:25px;margin-top:30px;padding:14px 18px;border:1px solid rgba(99,210,235,.4);background:rgba(51,137,174,.1);color:#b4f0f5!important;font-size:12px}.cael-visual{width:min(35vw,410px);aspect-ratio:1;position:relative;justify-self:center;display:grid;place-items:center}.cael-visual-ring{position:absolute;border:1px solid rgba(100,213,235,.32);border-radius:50%;transform:rotate(-35deg) scaleY(.72)}.ring-a{width:100%;height:100%}.ring-b{width:75%;height:128%;transform:rotate(48deg) scaleY(.72);border-color:rgba(108,151,238,.38)}.ring-c{width:56%;height:56%;border-style:dashed;border-color:rgba(170,144,242,.5)}.cael-visual-core{width:32%;height:32%;border-radius:28%;transform:rotate(45deg);display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#d9fbff,#327a9c 48%,#142b4c);border:1px solid rgba(146,236,249,.8);box-shadow:0 0 35px rgba(70,204,231,.32),0 0 100px rgba(68,120,210,.2)}.cael-visual-core span{transform:rotate(-45deg);font:700 36px Manrope,sans-serif;color:#e4fdff;text-shadow:0 0 20px #5ce4f1}.cael-node{position:absolute;width:8px;height:8px;border-radius:50%;background:#69e4ee;box-shadow:0 0 15px #69e4ee}.node-one{top:14%;left:27%}.node-two{right:9%;top:48%;background:#a994ff;box-shadow:0 0 15px #a994ff}.node-three{bottom:12%;left:35%}.node-four{left:8%;top:55%;background:#68aaff;box-shadow:0 0 15px #68aaff}.cael-visual-caption{position:absolute;bottom:0;color:#7299ad;font-size:8px;letter-spacing:.19em}.cael-hero-foot{position:absolute;bottom:24px;left:clamp(24px,10vw,160px);right:clamp(24px,10vw,160px);display:flex;justify-content:space-between;color:#638397;font-size:8px;letter-spacing:.17em}
+.cael-intro,.cael-principles,.cael-systems{padding:100px clamp(24px,10vw,160px);background:#091725}.cael-section-head{display:flex;justify-content:space-between;align-items:center;color:#688da1;font-size:8px;letter-spacing:.18em}.cael-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start;margin-top:20px}.cael-intro h2,.cael-systems h2,.cael-method h2,.cael-status h2{font-size:clamp(36px,4.5vw,58px);margin:26px 0}.cael-intro-grid>div{padding-top:27px}.cael-intro-grid p,.cael-method-copy>p,.cael-status-copy>p{font-size:13px;line-height:1.95;color:#9bb1bf}.cael-intro-grid p+p{margin-top:15px}
+.cael-principles{background:linear-gradient(180deg,#091725,#0a1b2b);padding-top:25px}.cael-principle-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}.cael-principle-grid article{padding:25px 21px 28px;border:1px solid rgba(113,186,215,.16);background:linear-gradient(145deg,rgba(25,58,79,.5),rgba(11,27,43,.65));min-height:210px}.cael-principle-grid article>span{font-size:9px;color:#71d5e4;letter-spacing:.15em}.cael-principle-grid h3{font:600 16px Manrope,sans-serif;margin:25px 0 11px}.cael-principle-grid p{font-size:11px;line-height:1.8;color:#91aab9}
+.cael-systems{background:radial-gradient(ellipse at 85% 5%,rgba(57,111,172,.13),transparent 35%),#071320;padding-top:100px}.cael-systems h2{margin-bottom:40px}.cael-systems-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.cael-systems-grid article{padding:27px 28px 29px;border:1px solid rgba(116,183,218,.17);background:rgba(17,42,60,.48);min-height:205px}.cael-system-index{font-size:8px;letter-spacing:.17em;color:#6bbfd0}.cael-systems-grid h3{font:600 25px Manrope,sans-serif;margin:17px 0 10px;color:#e5f8ff}.cael-systems-grid p{font-size:12px;line-height:1.8;color:#9bb1bf;max-width:560px}.cael-systems-grid small{display:block;margin-top:20px;font-size:8px;letter-spacing:.15em;color:#6f91a4}
+.cael-method{padding:100px clamp(24px,10vw,160px);display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:center;background:linear-gradient(115deg,#0b1b2c,#0c2035 65%,#121d37);border-top:1px solid rgba(116,183,218,.1)}.cael-method-art{position:relative;width:min(29vw,310px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;justify-self:center;background:radial-gradient(circle,rgba(71,181,214,.13),transparent 67%)}.cael-method-loop{position:absolute;inset:5%;border:1px solid rgba(93,213,232,.55);border-radius:50%;box-shadow:0 0 45px rgba(63,194,224,.12),inset 0 0 35px rgba(63,194,224,.06);animation:cael-spin 24s linear infinite}.cael-method-loop.loop-two{inset:19%;border-color:rgba(170,145,243,.5);animation-direction:reverse;animation-duration:17s}.cael-method-center{font-size:76px;color:#8cebf1;text-shadow:0 0 30px rgba(90,220,240,.4)}.cael-method h2{line-height:1.13}.cael-method-copy>p{max-width:660px}
+.cael-status{padding:90px clamp(24px,10vw,160px);display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;background:#081522;border-top:1px solid rgba(116,183,218,.12)}.cael-status h2{margin-bottom:0}.cael-status-copy>p{max-width:620px}.cael-secondary{display:inline-block;margin-top:25px;padding-bottom:7px;border-bottom:1px solid rgba(128,222,237,.45);color:#a2eaf1!important;font-size:12px}
+.cael-footer{min-height:82px;padding:22px clamp(24px,6vw,96px);display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid rgba(126,191,229,.13);color:#698b9c;font-size:9px;letter-spacing:.13em;background:#060f19}.cael-footer a{color:#9beef1}
+@keyframes cael-spin{to{transform:rotate(360deg)}}@keyframes cael-breathe{to{transform:translate3d(-18px,16px,0) scale(1.1)}}
+@media(max-width:900px){.cael-principle-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.cael-header{padding:0 18px}.cael-header-mark{font-size:10px}.cael-contact{font-size:10px;padding:9px}.cael-hero{grid-template-columns:1fr;padding-top:76px;padding-bottom:75px}.cael-hero h1{font-size:49px}.cael-visual{width:min(73vw,320px);margin:42px auto 10px}.cael-hero-foot{left:22px;right:22px;font-size:7px}.cael-hero-foot span:last-child{display:none}.cael-intro,.cael-principles,.cael-systems{padding:75px 22px}.cael-intro-grid,.cael-method,.cael-status{grid-template-columns:1fr;gap:28px}.cael-intro-grid>div{padding-top:0}.cael-principle-grid,.cael-systems-grid{grid-template-columns:1fr}.cael-principle-grid article{min-height:0}.cael-method,.cael-status{padding:75px 24px}.cael-method-art{width:min(68vw,270px)}.cael-footer{flex-direction:column;align-items:flex-start;padding:24px}.cael-footer span:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){.cael-glow,.cael-method-loop{animation:none}}
 `;
