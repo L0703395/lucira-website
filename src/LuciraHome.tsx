@@ -35,6 +35,11 @@ export default function LuciraHome() {
     window.addEventListener('hashchange', syncPage);
     return () => window.removeEventListener('hashchange', syncPage);
   }, []);
+
+  useEffect(() => {
+    // Start at the top whenever the user switches between Lucira and XPM.
+    window.scrollTo(0, 0);
+  }, [activePage]);
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [message, setMessage] = useState('');
 
