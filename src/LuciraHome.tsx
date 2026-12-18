@@ -287,7 +287,7 @@ const styles = `
 .ls-nav-cta{border-color:#c9e4f3;color:#176cb4!important}.ls-mobile-cta{border-color:#c9e4f3;color:#176cb4}
 .ls-footer .ls-mark i:nth-child(3){border-color:#ff9b52}
 @media(max-width:680px){.ls-hero{background:radial-gradient(ellipse at 80% 48%,rgba(45,133,255,.10),transparent 42%),#fff}}
-
+`;
 
 const xpmStyles = `
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
