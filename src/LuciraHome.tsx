@@ -88,8 +88,8 @@ export default function LuciraHome() {
           <section className="xpm-film-section" id="xpm-film">
             <div className="xpm-section-top"><div className="xpm-kicker"><span /> THE XPM VISION</div><span className="xpm-index">02 / FILM</span></div>
             <div className="xpm-film-frame">
-              <video className="xpm-film" controls playsInline preload="metadata" poster="/videos/xpm-ad-poster.jpg">
-                <source src="/videos/xpm-ad.mp4" type="video/mp4" />
+              <video className="xpm-film" controls playsInline preload="metadata">
+                <source src="/xpm_Preview.mp4" type="video/mp4" />
                 Your browser does not support the video element.
               </video>
               <div className="xpm-film-caption"><span>XPM — XENON PRECISION MEDICINE</span><span>RESEARCH CONCEPT FILM · 00:10</span></div>
