@@ -84,7 +84,7 @@ export default function LuciraHome() {
               <div className="xpm-kicker"><span /> XENON PRECISION MEDICINE</div>
               <h1>Where science<br />meets <em>possibility.</em></h1>
               <p>Exploring the intersection of xenon science, cellular research, and precision medicine.</p>
-              <a href="#xpm-film" className="xpm-primary">Watch the vision <span>↓</span></a>
+              <a href="#xpm-film" className="xpm-primary" onClick={(event) => { event.preventDefault(); document.getElementById("xpm-film")?.scrollIntoView({ behavior: "smooth", block: "start" }); }}>Watch the vision <span>↓</span></a>
             </div>
             <div className="xpm-hero-orbit" aria-hidden="true"><div className="xpm-orbit xpm-orbit-1" /><div className="xpm-orbit xpm-orbit-2" /><div className="xpm-orbit xpm-orbit-3" /><div className="xpm-orbit-core"><span /></div><i className="xpm-orbit-node node-a" /><i className="xpm-orbit-node node-b" /><i className="xpm-orbit-node node-c" /></div>
             <div className="xpm-hero-foot"><span>RESEARCH / CELLULAR PROFILES / XENON</span><span>01 — INTRODUCTION</span></div>
