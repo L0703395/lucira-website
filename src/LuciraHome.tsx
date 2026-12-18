@@ -29,9 +29,9 @@ const projects = [
 ];
 
 export default function LuciraHome() {
-  const [activePage, setActivePage] = useState(window.location.hash === '#xpm' ? 'xpm' : 'home');
+  const [activePage, setActivePage] = useState(window.location.hash.startsWith('#xpm') ? 'xpm' : 'home');
   useEffect(() => {
-    const syncPage = () => setActivePage(window.location.hash === '#xpm' ? 'xpm' : 'home');
+    const syncPage = () => setActivePage(window.location.hash.startsWith('#xpm') ? 'xpm' : 'home');
     window.addEventListener('hashchange', syncPage);
     return () => window.removeEventListener('hashchange', syncPage);
   }, []);
