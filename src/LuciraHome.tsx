@@ -16,7 +16,6 @@ const projects = [
     type: 'INTELLIGENT SYSTEMS',
     description: 'An independent research and development project exploring intelligent systems, computational frameworks, and transparent software architecture.',
     accent: 'blue',
-    href: 'https://www.caeliaris.com',
   },
   {
     number: '03',
